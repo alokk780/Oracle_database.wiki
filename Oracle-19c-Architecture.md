@@ -67,6 +67,35 @@ It run on database server.
 ### What happen when server process dies 
     * User process is terminated.
     * user must reconnect.
+### Dispatcher in shared server-
+  A dispatcher is foreground process that receives requests from multiple user process and routes them to server process , then send the result back to user.
+
+  Why need dispatcher?
+
+  Many user connects simultaneously ,oracle can't allow every user to talk to shared serves.
+  dispatcher acts as traffic controller.
+
+  It run on oracle database server , process names Dnnn (D001,D002 ....)
+
+  dispatcher never execute SQL.
+
+   Dispatcher -- Network handling
+
+   shared server-- SQL execution
+ 
+What happen when Dispatcher fails?
+
+User connection through that dispatcher are dropped , PMON may restart the dispatcher.
+to check dispatcher we can use view -- V$dispatcher.
+
+# Classification of different components of oracle database.
+
+
+
+![DATBASE STRCUCTURE](https://github.com/user-attachments/assets/506a12d5-1e85-4569-b3d0-3d74a7eae381)
+ 
+## SGA (SYSTEM GLOBAL AREA)
+
 
 
 
