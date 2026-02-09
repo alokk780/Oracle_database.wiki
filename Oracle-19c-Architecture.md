@@ -96,6 +96,31 @@ to check dispatcher we can use view -- V$dispatcher.
  
 ## SGA (SYSTEM GLOBAL AREA)
 
+The SGA is a shared memory area that contains data and control information for the Oracle instance. All server and background processes share this memory.
+
+### SGA Components:
+
+•	Database Buffer Cache: Stores copies of data blocks read from datafiles. Uses LRU (Least Recently Used) algorithm. Sized by DB_CACHE_SIZE parameter. Reduces disk I/O by keeping frequently accessed data in memory.
+
+•	Shared Pool: Contains Library Cache (SQL statements, execution plans, PL/SQL code) and Data Dictionary Cache (metadata). Sized by SHARED_POOL_SIZE. Critical for parsing and executing SQL
+
+•	Redo Log Buffer: Circular buffer that stores redo entries (change vectors) before writing to redo log files. Sized by LOG_BUFFER parameter. LGWR writes when buffer is 1/3 full, every 3 seconds, or at commit.
+
+•	Large Pool: Optional area for large memory allocations like RMAN backup/restore operations, I/O server processes, shared server sessions. Sized by LARGE_POOL_SIZE. Relieves pressure on shared pool.
+
+•	Java Pool: Stores Java code and data within JVM. Sized by JAVA_POOL_SIZE. Required if using Java stored procedures.
+
+•	Streams Pool: Used by Oracle Streams for data replication and event management. Sized by STREAMS_POOL_SIZE.
+
+•	Fixed SGA: Contains general information about instance state, process and session information. Size is fixed and determined by Oracle.
+
+## PGA (PROGRAM GLOBAL AREA)
+
+
+
+
+
+
 
 
 
