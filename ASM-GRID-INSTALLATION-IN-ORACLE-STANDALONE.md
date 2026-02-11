@@ -71,7 +71,8 @@
 <img width="528" height="42" alt="gridsh" src="https://github.com/user-attachments/assets/d2d94d17-204b-4f5f-82b7-b8d61fe47ef3" />
 
 ## install
-![Uploading install 1.PNG…]()
+<img width="903" height="605" alt="install 1" src="https://github.com/user-attachments/assets/db561f24-52d7-434d-9b54-a745b6f491d2" />
+
 <img width="849" height="602" alt="install2" src="https://github.com/user-attachments/assets/8f683a28-b01c-49bb-8d23-7abf894eba62" />
 
 <img width="837" height="599" alt="install3" src="https://github.com/user-attachments/assets/c13faecb-bc11-48d9-8610-b9acd58d1aca" />
