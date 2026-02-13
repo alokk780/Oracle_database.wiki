@@ -54,14 +54,35 @@
 
 ### How to set recovery file destination to '/u01/app/oracle/FRA'
 
+<img width="1102" height="132" alt="ar1" src="https://github.com/user-attachments/assets/9f2a31e1-91bb-4f65-a332-ce1538bf08cd" />
+
 ### How to set recovery file destination Size to 8900MB.
+<img width="1102" height="109" alt="ar2" src="https://github.com/user-attachments/assets/e4496be3-a2ed-4f90-983c-cfad36389e28" />
 
 ### How to enable archivelog?
+<img width="1107" height="466" alt="ar3" src="https://github.com/user-attachments/assets/da982fb3-5c80-4338-9af0-702652653ddb" />
 
 ### How to disable archivelog?
+<img width="1107" height="475" alt="ar4" src="https://github.com/user-attachments/assets/0551704a-ca2d-438b-85ec-3c700438ab00" />
 
 ### How to Check size of archive generation per day ?
 
 ### How to check FRA Usage?
+
+# Startup & Shutdown Stages
+
+### How to start DB in restricted mode.
+<img width="1103" height="199" alt="st1" src="https://github.com/user-attachments/assets/4905e1fb-9f35-466c-bc6f-60ad77180803" />
+
+### How to bring DB to no restricted mode.
+<img width="1112" height="283" alt="st2" src="https://github.com/user-attachments/assets/5dd3e327-6861-41a5-bb15-a415a9d25bd8" />
+
+
+
+
+
+
+
+
 
 
