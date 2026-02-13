@@ -46,7 +46,21 @@
 login:
 sqlplus / as sysdba
 
+ ## to check pdbs
+
 SQL> show pdbs;
+
+<img width="725" height="125" alt="show pdbs" src="https://github.com/user-attachments/assets/d0b08633-b09d-487c-a7ca-6d0405a609a4" />
+
+## to check container name
+ 
+SQL> show con_name;
+
+<img width="726" height="112" alt="show container" src="https://github.com/user-attachments/assets/e82fe627-687f-4a6e-b12b-b1724159206d" />
+
+
+
+
 
 
 
