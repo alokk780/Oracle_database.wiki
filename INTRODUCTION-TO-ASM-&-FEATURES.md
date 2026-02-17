@@ -101,6 +101,14 @@ ASM implements its own file system layer. Oracle database files stored in ASM ar
 
 
 
+# FEATURES OF ASM
+
+## DISK REDENDENCY | DISK ADDITION | REBALANCING 
+
+
+
+
+
 
 
 
