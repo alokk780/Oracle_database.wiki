@@ -103,7 +103,86 @@ ASM implements its own file system layer. Oracle database files stored in ASM ar
 
 # FEATURES OF ASM
 
-## DISK REDENDENCY | DISK ADDITION | REBALANCING 
+## DISK REDUNDANCY | DISK ADDITION | REBALANCING 
+
+### DISK REDUNDANCY
+
+Disk redundancy in Oracle ASM (Automatic Storage Management)
+provides data protection against disk failures by automatically mirroring data across different failure groups. It ensures high availability and data integrity by maintaining multiple copies of data, allowing the database to continue operating even if storage devices fail.
+
+- REDUNDANCY LEVELS
+
+ASM supports three levels of redundancy that control how many copies of data are maintained:
+1 - External Redundancy: No mirroring; data redundancy is managed by an external storage array. 
+2 - High Redundancy (3-way Mirroring): Each extent is mirrored on three different disks, providing protection against two simultaneous disk failures.
+3- Normal Redundancy (2-way Mirroring): Each extent is mirrored on two different disks, providing protection against a single disk failure.
+
+### REBALANCING
+
+When disks are added or removed, ASM automatically redistributes data to maintain even distribution across all available storage
+
+ 
+<img width="697" height="301" alt="asmrebal" src="https://github.com/user-attachments/assets/11642725-c038-4b10-8d58-004a3e0561f3" />
+ 
+ - REBALANCE POWER CONTROL
+
+The ASM_POWER_LIMIT parameter controls rebalancing speed:
+
+<img width="725" height="227" alt="asmrebalpower" src="https://github.com/user-attachments/assets/b47d4b67-3049-4b3f-a306-0f71561efea8" />
+
+- Rebalancing occurs when:
+
+   1- Disk added
+   2- Disk dropped
+   3- Disk failure
+- Manual Rebalance:
+
+ ALTER DISKGROUP DATA REBALANCE POWER 5;
+
+- Key Benefits of rebalancing
+   1- Online storage expansion without downtime
+   2- Automatic load balancing after configuration changes
+   3- Transparent to applications and users
+   4- Controllable impact on system performance
+
+Check Rebalance:
+
+SELECT * FROM v$asm_operation;
+
+### DISK ADDITION
+
+- Adding Disks to a Disk Group is done with the “alter diskgroup” command.
+- Oracle provides the alter diskgroup command to adding or removing physical disks within SQL*Plus:
+
+### First we identify the ASM diskgroup where we want to add the disk:
+
+<img width="768" height="166" alt="v$asm_diskgroup" src="https://github.com/user-attachments/assets/3a739903-6257-4623-bb66-8e5a41dace60" />
+
+### Next, we identify the disks to see which disk should be added to the diskgroup:
+
+<img width="1341" height="271" alt="v$asm_disk" src="https://github.com/user-attachments/assets/433fe9c2-8e43-4774-a3de-aba3fe794ce0" />
+
+### Now, we can add the disk to the ASM diskgroup:
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
