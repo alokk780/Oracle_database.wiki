@@ -113,8 +113,11 @@ provides data protection against disk failures by automatically mirroring data a
 - REDUNDANCY LEVELS
 
 ASM supports three levels of redundancy that control how many copies of data are maintained:
+
 1 - External Redundancy: No mirroring; data redundancy is managed by an external storage array. 
+
 2 - High Redundancy (3-way Mirroring): Each extent is mirrored on three different disks, providing protection against two simultaneous disk failures.
+
 3- Normal Redundancy (2-way Mirroring): Each extent is mirrored on two different disks, providing protection against a single disk failure.
 
 ### REBALANCING
