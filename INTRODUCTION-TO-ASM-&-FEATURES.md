@@ -143,9 +143,13 @@ The ASM_POWER_LIMIT parameter controls rebalancing speed:
  ALTER DISKGROUP DATA REBALANCE POWER 5;
 
 - Key Benefits of rebalancing
+
    1- Online storage expansion without downtime
+
    2- Automatic load balancing after configuration changes
+
    3- Transparent to applications and users
+
    4- Controllable impact on system performance
 
 Check Rebalance:
