@@ -161,7 +161,8 @@ you can veriy by login to cdb and use view cdb_users.
 
 # Privilege and Role Management
 
-- Oracle privileges control what users can do. There are two types of privilege-
+- Oracle privileges control what users can do. There are two types of privilege
+
   1 - system privilege-allow users to perform specific actions
   2 - object privilege-allow access to specific database objects
 
@@ -221,6 +222,36 @@ you can veriy by login to cdb and use view cdb_users.
 
 
 ***
+
+
+# Lockdown Profile
+
+- Lockdown Profiles (introduced in Oracle 12.2) restrict operations that local users and common users can perform within a PDB. They are defined in CDB$ROOT and applied to individual PDBs for fine-grained security hardening.
+
+### What Lockdown Profile Do
+
+- Restrict SQL features (e.g., ALTER SYSTEM, CREATE PLUGGABLE DATABASE)
+- Disable specific database options (e.g., Java, XDB, Oracle Text)
+- Control network access from within PDB (UTL_TCP, UTL_HTTP, UTL_SMTP, etc.)
+- Restrict administrative commands (STARTUP, SHUTDOWN, ALTER DATABASE)
+- Prevent certain privilege 
+
+### Creating lockdown profile
+
+- Must be connected to CDB$ROOT
+
+<img width="449" height="126" alt="lodkdown1" src="https://github.com/user-attachments/assets/b6967236-4410-4855-a020-76d4f16d71ec" />
+
+## Adding Restrictions to a Lockdown Profile
+
+### giving restriction to profile
+<img width="1053" height="135" alt="lockdown2" src="https://github.com/user-attachments/assets/df54665c-6a4b-48f1-a026-b0fbef19c744" />
+
+
+
+### view to check lockdown profile
+
+<img width="1292" height="185" alt="lockdown3" src="https://github.com/user-attachments/assets/b571f42c-b9e4-4212-b8cb-7605afc5faeb" />
 
 
 
