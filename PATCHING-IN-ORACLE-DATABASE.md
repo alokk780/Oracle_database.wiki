@@ -48,6 +48,18 @@
 
 
 ***
+# Patching Process
+
+## Pre Patch activity-
+
+- Download Patch 19.30RU /check README.html  file & download OPatch utility , then place it in server.
+
+- Check backup (success)
+- purge recycle bin
+- check for invilid objects
+- upgrade opatch utility
+-
+- 
 
 
 
