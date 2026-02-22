@@ -132,14 +132,9 @@
 
 
 
+***
 
 
+## HOT STEPS  FOR DATABASE PATCHING-
 
-
-
-
-
-
-
-
-
+<img width="816" height="396" alt="hot steps" src="https://github.com/user-attachments/assets/b8c5ba4f-3f70-41b6-ab9e-8401f0db863f" />
