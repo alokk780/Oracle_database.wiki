@@ -8,9 +8,13 @@
 - Each new version (like 12c → 19c → 23ai→26ai) provides:
 
 1- Performance improvements
+
 2- Automatic indexing
+
 3- Improved partitioning
+
 4- Better JSON support
+
 5- Enhanced security features
 
 ### Security Fixes
@@ -29,7 +33,9 @@
 
 2-Critical Patch Updates (CPU)
 
-3-Technical support for supported versions (like 19c LTS).
+3-Technical support 
+
+for supported versions (like 19c LTS).
 
 ### Application Requirements
 
@@ -42,10 +48,15 @@
 - Migration = Same data, new environment
 
 
+<img width="585" height="308" alt="difference upgrade and migration" src="https://github.com/user-attachments/assets/b140e952-d464-4990-b551-19ac9bc1a2c3" />
+
+## Methods to Upgrade Oracle Database-
+1-DBUA (Graphical Upgrade) - simple ,Automatic pre-checks. used for small databases.
+
+2- using autoupgrade utility - can upgrade multiple databases at a time .
 
 
-
-
+***
 
 
 
