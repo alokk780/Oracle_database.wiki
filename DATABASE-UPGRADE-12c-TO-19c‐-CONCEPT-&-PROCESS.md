@@ -9,7 +9,7 @@
 
 # DATABASE UPGRADE FROM 12C TO 19C USING autoupgrade.jar utitity.
 
-### we are upgrading database ZOHO from 12c to 19c  for the install 19c software using ./runInstaller  at u01 location and install 12c software and databse with name ZOHO at u02 location in the same server.
+### we are upgrading database ZOHO from 12c to 19c  for that install 19c software using ./runInstaller  at u01 location and install 12c software and databse with name ZOHO at u02 location in the same server.
 
 ## pre upgrade steps-
 
