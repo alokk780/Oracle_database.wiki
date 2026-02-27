@@ -196,18 +196,21 @@ for supported versions (like 19c LTS).
 
 ### verify the database ( cat /etc/oratab) 
 <img width="525" height="89" alt="16 verify database" src="https://github.com/user-attachments/assets/efb4ee19-1484-429c-90b3-6d5a61f2eb84" />
-- verify from spfile location wheather it has been changed to u01 from u01
+
+- verify from spfile location wheather it has been changed to u01 from u02
 
 <img width="726" height="126" alt="16 1 verify sp file" src="https://github.com/user-attachments/assets/1b735fe5-df8b-4874-8ccc-18b434edda4e" />
  
 ### validate invalid objects  run utlrp.sql
 
 <img width="822" height="223" alt="17 post utlrp" src="https://github.com/user-attachments/assets/33db8097-fafa-4022-acbc-a996d5607b67" />
+
 ### gather statistics 
 
 <img width="472" height="100" alt="17 2 gatther stats" src="https://github.com/user-attachments/assets/73994483-5620-4114-a8fc-197645711ca2" />
 
 ### verify timezone 
+
 - its 32 fine , if it would have 26 then we have to manually update )
 
 <img width="486" height="150" alt="17 4 timezone verify" src="https://github.com/user-attachments/assets/56a6102f-6ef2-4696-a32b-ffec669c1835" />
