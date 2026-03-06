@@ -57,7 +57,8 @@ https://mega.nz/file/LpIQ1ZyQ#i-UibykFtnIBOKlWD5eLP1MtrWHi-mzuns2LLf8bjqI
 - addm full report link-
 https://mega.nz/file/P0xRhSoD#9Wj3q0gZdxC9PP7qJv_ll_3g7IvrvtCx6SeA-gy7Gvc
 
-## ash report generation
+## ash report generation.
+
 - ashrpt.sql script location
 <img width="699" height="95" alt="ashlocation" src="https://github.com/user-attachments/assets/b9bff533-f37e-4d89-99e5-eb6a22577bc1" />
 
