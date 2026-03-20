@@ -30,3 +30,37 @@ SELECT * FROM employees  WHERE emp_id = 100;
 ## Execution Plan
 
 - Execution Plan shows the actual path taken by optimizer when the query is executed.
+
+
+***
+
+# Concept of rownum and rowid -
+## rownum- 
+### Rownum is a pseudocolumn (oracle-specified) that assigns a sequential number to each row as it is returned by query - before any order by is applied.
+### key observations -
+- assigned before shorting , so using it with order by can give unexpected results.
+- starts 1 for every query.
+- commonly used for pagination or limiting rows.
+### practical uses-
+
+<img width="881" height="207" alt="rownum" src="https://github.com/user-attachments/assets/5f6782bb-e29f-4af1-b474-86b0b5333f71" />
+<img width="838" height="219" alt="rownum1" src="https://github.com/user-attachments/assets/e71ab952-7278-4bfc-b28a-57363a35e75b" />
+
+## rowid -
+### Rowid is pseudocolumn that represents the physical address of each row on disk ,uniquely identifies where the row is stored in database.
+### key observations
+- uniquely identifies each row's physical location (file, block , rowslot)
+- fastest way to access a single row ( used internally by indexes)
+- can change if a row is moved ( e.g. - after table reorganization)
+- not meant for application logic , mainly used for internal/admin purposes.
+### pratical uses-
+<img width="849" height="241" alt="row id" src="https://github.com/user-attachments/assets/ecafd0d3-5c09-43d9-9c2f-6f2a9fa284c0" />
+- for faster access we can use rowid 
+
+<img width="836" height="170" alt="row id 1" src="https://github.com/user-attachments/assets/b3ca9e0f-c11b-4232-953e-1b880ce94d63" />
+
+
+
+
+
+
