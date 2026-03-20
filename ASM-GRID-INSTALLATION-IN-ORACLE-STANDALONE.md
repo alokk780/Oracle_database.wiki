@@ -86,6 +86,11 @@
 <img width="819" height="600" alt="install9" src="https://github.com/user-attachments/assets/76946b7b-02fd-4538-9af0-642741c74dde" />
 <img width="806" height="600" alt="install10" src="https://github.com/user-attachments/assets/1ac6a5fd-46d9-45db-85ee-958b8de1f4ec" />
 
+### configure disk group using asmca utility.
+
+<img width="713" height="98" alt="1" src="https://github.com/user-attachments/assets/54cf6f20-eff6-45e0-a8d9-f63ebab221da" />
+
+
 
 
 
