@@ -50,7 +50,12 @@ execute bin file from /u01
 
 <img width="847" height="584" alt="install 12 oem" src="https://github.com/user-attachments/assets/c11db929-2af9-4a21-9373-72686900f066" />
 
-<img width="827" height="601" alt="install 13 oem" src="https://github.com/user-attachments/assets/fbf2ad94-c1e6-4909-8829-1b81386b79ea" />
+
+<img width="827" height="601" alt="install 13 oem" src="https://github.com/user-attachments/assets/53aefed9-4dbb-46d0-a1f9-bf81afeec0d7" />
+
+
+<img width="813" height="621" alt="install 14 oem" src="https://github.com/user-attachments/assets/2fd5db5d-5f8f-4467-83a7-cb7076ed4cd1" />
+
 
 <img width="814" height="598" alt="install 16 oem" src="https://github.com/user-attachments/assets/a5f7a491-b9e8-41b5-a765-674b059822b1" />
 
