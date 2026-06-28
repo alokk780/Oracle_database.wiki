@@ -52,7 +52,7 @@ execute bin file from /u01
 
 <img width="827" height="601" alt="install 13 oem" src="https://github.com/user-attachments/assets/fbf2ad94-c1e6-4909-8829-1b81386b79ea" />
 
-<img width="813" height="621" alt="install 14 oem" src="https://github.com/user-attachments/assets/2380cd5f-9c7a-4c93-8ca8-5c207af34f63" />
+
 <img width="838" height="693" alt="install 15 oem" src="https://github.com/user-attachments/assets/1cc37e18-8184-4699-be29-8f018523d176" />
 <img width="814" height="598" alt="install 16 oem" src="https://github.com/user-attachments/assets/a5f7a491-b9e8-41b5-a765-674b059822b1" />
 <img width="753" height="194" alt="install 17 oem" src="https://github.com/user-attachments/assets/7424439c-00bd-4416-8648-7588477cc896" />
