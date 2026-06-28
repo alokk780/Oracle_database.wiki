@@ -1,6 +1,8 @@
 # installation of OEM 13c on lab environment.
 # Preparation steps
 ## linux 7.9 and 19c standalone database is configured
+
+## listener and database should be up and running. 
 ##  before installing make sure tmp has more than 15G space and /u01 has more than 100G space avilable.
 
 ## make oms home and agent home directories.
