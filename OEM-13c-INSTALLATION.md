@@ -50,18 +50,30 @@ execute bin file from /u01
 
 <img width="847" height="584" alt="install 12 oem" src="https://github.com/user-attachments/assets/c11db929-2af9-4a21-9373-72686900f066" />
 
-<img width="827" height="601" alt="install 13 oem" src="https://github.com/user-attachments/assets/fbf2ad94-c1e6-4909-8829-1b81386b79ea" /
+<img width="827" height="601" alt="install 13 oem" src="https://github.com/user-attachments/assets/fbf2ad94-c1e6-4909-8829-1b81386b79ea" />
 
 <img width="814" height="598" alt="install 16 oem" src="https://github.com/user-attachments/assets/a5f7a491-b9e8-41b5-a765-674b059822b1" />
+
 <img width="753" height="194" alt="install 17 oem" src="https://github.com/user-attachments/assets/7424439c-00bd-4416-8648-7588477cc896" />
+
 <img width="821" height="614" alt="install 18 oem" src="https://github.com/user-attachments/assets/2327d288-9fb2-419e-b6b9-9b13aaecd653" />
+
 <img width="837" height="599" alt="install 19 oem" src="https://github.com/user-attachments/assets/95c12fee-ac02-4ef1-b867-17c56fbcf011" />
+
 <img width="824" height="601" alt="install 20 oem" src="https://github.com/user-attachments/assets/439f9435-87d8-4b48-87c5-7fae6351c32a" />
+
 <img width="828" height="639" alt="install 21 oem" src="https://github.com/user-attachments/assets/b43ec8f7-2b69-4f68-b68c-2d28b81f71b6" />
+
 <img width="812" height="604" alt="install 22 oem" src="https://github.com/user-attachments/assets/84ea012a-f237-46c7-8365-4d2814ba3ed8" />
+
 <img width="857" height="567" alt="install 23 oem" src="https://github.com/user-attachments/assets/5b845fa3-18dd-4bd0-add9-f9061ac54d4c" />
+
 <img width="823" height="576" alt="install 24 oem" src="https://github.com/user-attachments/assets/343100fa-874f-4e8a-9c65-8ee9dec899f5" />
+
 <img width="1081" height="591" alt="install 25 oem" src="https://github.com/user-attachments/assets/3fd7ee3d-3b2f-4e4e-aa81-73b992aab6e7" />
+
 <img width="830" height="620" alt="install 26 oem" src="https://github.com/user-attachments/assets/211659a9-af70-4a24-950f-814281cae029" />
+
 <img width="1366" height="760" alt="install 27 oem" src="https://github.com/user-attachments/assets/454e7c70-88f8-4ec5-a4e1-9e0df55d15cb" />
+
 <img width="1366" height="767" alt="install 28 oem" src="https://github.com/user-attachments/assets/dedfad9a-469c-4873-8c77-f8b6c8015522" />
